@@ -1,0 +1,10 @@
+.env
+*.session
+*.session-journal
+token.json
+credentials.json
+state.json
+__pycache__/
+*.pyc
+.venv/
+venv/
